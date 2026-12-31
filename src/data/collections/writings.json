@@ -1,0 +1,52 @@
+[
+    {
+        "title": "Design is a decision, not a style",
+        "slug": "design-is-a-decision",
+        "category": "Design",
+        "dateFormatted": "May 28, 2026",
+        "readTime": "6 min read",
+        "description": "The portfolios that age well aren't the ones with a signature look — they're the ones with a signature way of choosing.",
+        "link": "/writing/design-is-a-decision",
+        "content": "<p>Ask a designer what their style is and you'll usually get a mood board. Ask what their decisions are and the room goes quiet. But style is just the residue of decisions repeated — and if you can't name the decisions, you can't repeat them on purpose.</p><h2>The decisions that compound</h2><p>Every project I've kept in my portfolio survives because of choices, not aesthetics: one accent instead of three, a type scale with real jumps in it, whitespace treated as content. None of those are a look. All of them produce one.</p><p>The test I use now: could I hand my rules to another designer and get work that feels mine? When the answer is yes, the system is real. When the answer is \"well, they'd need my taste\" — there is no system, just habits I haven't examined.</p><h2>Write the rule down</h2><p>Whenever a choice works, I write the rule that made it work. Not the outcome — the rule. \"Headings never get two colors.\" \"The accent appears where money moves, nowhere else.\" A page of those is worth more than a dribbble archive, because rules transfer and screenshots don't.</p><p>Style is what people see. Decisions are what you own.</p>"
+    },
+    {
+        "title": "The case for boring tools",
+        "slug": "the-case-for-boring-tools",
+        "category": "Process",
+        "dateFormatted": "Apr 14, 2026",
+        "readTime": "5 min read",
+        "description": "Every hour spent relearning a rewritten tool is an hour the work didn't get. My stack is old, stable, and none of my clients can tell.",
+        "link": "/writing/the-case-for-boring-tools",
+        "content": "<p>My editor is a decade old. My site generator predates most of the frameworks that were supposed to replace it. The newest thing in my toolchain is the browser — and I'd change that if I could.</p><h2>Novelty is a cost center</h2><p>Tools promise leverage but bill you in attention. Every migration, every config rewrite, every \"we've rethought everything in v3\" is time subtracted from the actual work — and the work is the only thing the client ever sees. Nobody has once asked what I built their site with. They ask why it's fast.</p><h2>Pick tools like furniture</h2><p>I choose tools the way Forma's customers choose chairs: expecting to keep them a decade. That rules out most of what's exciting, which is exactly the point. The boring tool you know deeply beats the brilliant tool you know from the launch video.</p><p>Spend your novelty budget on the work. The work is allowed to be surprising. The toolchain isn't.</p>"
+    },
+    {
+        "title": "Typography carries more than words",
+        "slug": "typography-carries-more-than-words",
+        "category": "Type",
+        "dateFormatted": "Mar 12, 2026",
+        "readTime": "7 min read",
+        "description": "Before anyone reads a sentence on your site, the type has already told them who you are. Choose what it says.",
+        "link": "/writing/typography-carries-more-than-words",
+        "content": "<p>There's a moment before reading — half a second, maybe less — when a visitor's eye takes in the page as pure shape. Column, contrast, weight, space. In that half second the typography has already introduced you, and everything the words say next gets checked against that first impression.</p><h2>Set the register, then the text</h2><p>A condensed grotesque set huge and tight says: confident, direct, a little loud. A book serif on a long measure says: patient, considered, here for readers. Neither is better. But shipping one while your copy speaks in the other voice is how sites end up feeling faintly wrong in ways nobody can name.</p><h2>Scale is honesty</h2><p>Timid type scales — 18, 20, 24, 28 — read as indecision. If the heading matters, let it be four times the body, not 1.4 times. The jump is information: it tells the reader exactly what's structure and what's prose. Every size in between is a hedge.</p><p>My rule for this site was simple: two faces, real jumps, uppercase means display. The type was designed before a single sentence was written — because the type is read first.</p>"
+    },
+    {
+        "title": "Shipping the unglamorous version",
+        "slug": "shipping-the-unglamorous-version",
+        "category": "Process",
+        "dateFormatted": "Feb 20, 2026",
+        "readTime": "4 min read",
+        "description": "The version you're embarrassed by teaches you more in a week than the perfect version teaches you in a quarter of polishing.",
+        "link": "/writing/shipping-the-unglamorous-version",
+        "content": "<p>Atlas — the travel app I'm proudest of — launched without the map. The feature everyone now screenshots wasn't in version one, because version one had a job: find out if anyone would journal at all.</p><h2>Polish is a hiding place</h2><p>I've watched teams spend a quarter refining an onboarding flow for a product nobody had confirmed wanting. Polish feels like progress because it produces visible improvement daily. But it's improvement of the wrong certainty — you're sharpening the answer before checking the question.</p><h2>Embarrassment is data</h2><p>The unglamorous version tells you which missing thing users actually hit. Atlas's beta users didn't ask for the map — they asked for offline capture, which we hadn't ranked in our top five. The roadmap we shipped against was written by the gap between the rough version and real trips, not by our taste.</p><p>Ship the version that answers the question. The version worth being proud of is built from what you learn.</p>"
+    },
+    {
+        "title": "Color is a budget",
+        "slug": "color-is-a-budget",
+        "category": "Design",
+        "dateFormatted": "Jan 8, 2026",
+        "readTime": "5 min read",
+        "description": "Treat every hue as money spent. The sites that feel expensive are the ones that spend almost nothing, almost everywhere.",
+        "link": "/writing/color-is-a-budget",
+        "content": "<p>This site has exactly one color. Everything else is near-black, off-white, and the space between them. That wasn't a style choice — it was a budget decision, and budgets are what make choices real.</p><h2>Spending rules</h2><p>When color is a budget, you write spending rules. Mine: the accent buys attention, so it only appears where I want attention spent — the name, the labels, the numbers, the things you can click toward. Body copy never gets it. Backgrounds never get it. The moment the accent decorates, it stops directing.</p><h2>Why restraint reads as expensive</h2><p>Luxury goods understand this: one material, obsessively handled, beats ten materials adequately handled. A page with one hue used precisely implies the confidence to leave the rest alone. A page with six hues implies six people won an argument each.</p><p>Pick the color like you'll pay for every pixel it covers. You will — in coherence.</p>"
+    }
+]

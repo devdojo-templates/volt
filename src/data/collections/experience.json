@@ -1,0 +1,26 @@
+[
+    {
+        "role": "Design lead",
+        "company": "Northwind Labs",
+        "period": "2023 — Present",
+        "description": "Leading a five-person product design team across two B2B products. Rebuilt the design system, cut design-to-ship time in half, and put designers in the codebase."
+    },
+    {
+        "role": "Senior product designer",
+        "company": "Ledger Financial",
+        "period": "2020 — 2023",
+        "description": "Owned the core dashboard experience through a ground-up redesign. Shipped the one-number home view that lifted daily active use 24% in a quarter."
+    },
+    {
+        "role": "Product designer",
+        "company": "Signalhouse Network",
+        "period": "2018 — 2020",
+        "description": "Designed the network's identity system, web player, and publishing tools. Twelve shows, one grid, and a rollout that grew subscribers 40% in six months."
+    },
+    {
+        "role": "Designer & developer",
+        "company": "Freelance",
+        "period": "2016 — 2018",
+        "description": "Designed and built sites and small products for studios and startups. Learned to ship whole things alone — the habit everything since is built on."
+    }
+]

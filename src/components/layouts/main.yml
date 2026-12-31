@@ -1,0 +1,12 @@
+title: Main Layout
+description: The document shell — head, fonts, nav, and footer around every page
+fields:
+    title:
+        type: text
+        label: Default page title
+        default: "Noah Reyes — Designer & developer"
+    description:
+        type: textarea
+        label: Default meta description
+        rows: 2
+        default: "Designer and developer in San Francisco, building digital products people remember."

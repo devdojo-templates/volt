@@ -1,0 +1,26 @@
+title: Writing Ledger
+description: Hairline-divided rows from the writings collection — title, date, and an accent category tag
+fields:
+    label:
+        type: text
+        label: Section label
+        default: "Writing"
+    limit:
+        type: number
+        label: Posts shown
+        min: 1
+        max: 20
+        step: 1
+        default: "5"
+    showAllLink:
+        type: toggle
+        label: Show all-writing button
+        default: "0"
+    allText:
+        type: text
+        label: Button text
+        default: "All writing"
+    allUrl:
+        type: url
+        label: Button link
+        default: "/writing"

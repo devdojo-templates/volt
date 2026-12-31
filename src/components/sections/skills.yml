@@ -1,0 +1,19 @@
+title: Skill Grid
+description: Giant accent percentages over muted labels, from the skills collection
+fields:
+    label:
+        type: text
+        label: Section label
+        default: "Skills"
+    skills:
+        type: repeater
+        label: Skills
+        item_label: label
+        add_button_label: Add skill
+        sub_fields:
+            value:
+                type: text
+                label: Value
+            label:
+                type: text
+                label: Label

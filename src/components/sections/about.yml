@@ -1,0 +1,36 @@
+title: About
+description: The label, a bold lede, the longer story, and the accent tool cards from the tools collection
+fields:
+    label:
+        type: text
+        label: Section label
+        default: "About"
+    lede:
+        type: textarea
+        label: Lede
+        rows: 3
+        default: "I work at the intersection of design and engineering — shaping interfaces, identities, and the systems that keep them coherent."
+    body:
+        type: textarea
+        label: Body
+        rows: 6
+        default: "For ten years I’ve designed and shipped digital products for startups and studios — leading design at Northwind Labs by day, building open-source tools by night. I care about typographic systems, honest copy, and interfaces that respect the person using them. The work that lasts is never the loudest; it’s the most decided."
+    showTools:
+        type: toggle
+        label: Show tool cards
+        default: "1"
+    tools:
+        type: repeater
+        label: Tool cards
+        item_label: name
+        add_button_label: Add tool
+        sub_fields:
+            name:
+                type: text
+                label: Name
+            description:
+                type: text
+                label: Description
+            value:
+                type: text
+                label: Value

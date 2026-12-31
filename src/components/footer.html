@@ -1,0 +1,26 @@
+<Props links social tagline="Designing and building digital products people remember." copyright="© 2026 Noah Reyes. All rights reserved." />
+<footer class="border-t border-line">
+    <div class="mx-auto max-w-6xl px-6 py-14 md:py-16">
+        <div class="flex flex-wrap items-start justify-between gap-x-12 gap-y-10">
+            <div class="min-w-0">
+                <a href="/" aria-label="Homepage" class="flex items-center gap-x-2.5">
+                    <svg viewBox="0 0 32 32" class="size-6 shrink-0 fill-accent" aria-hidden="true">
+                        <path d="M21 2 5 19h8l-3 11 17-18h-9z"/>
+                    </svg>
+                    <span class="font-sans text-base font-semibold tracking-tight text-ink">{site.name}</span>
+                </a>
+                <p class="mt-4 max-w-[36ch] text-base text-pretty text-muted">{tagline}</p>
+            </div>
+
+            <nav aria-label="Footer" class="flex flex-col gap-y-3">
+                <Foreach links="link">
+                    <a href="{link.url}" class="text-base font-normal text-muted hover:text-ink">{link.text}</a>
+                </Foreach>
+            </nav>
+
+            <SocialLinks :items="social"/>
+        </div>
+
+        <p class="mt-12 border-t border-line pt-8 text-sm text-muted">{copyright}</p>
+    </div>
+</footer>

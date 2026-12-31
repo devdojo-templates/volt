@@ -1,0 +1,16 @@
+title: Page Hero
+description: The inner-page opener — kicker, a giant accent display title, and an optional intro
+fields:
+    kicker:
+        type: text
+        label: Kicker (optional)
+        default: ""
+    heading:
+        type: text
+        label: Heading
+        default: "Page"
+    intro:
+        type: textarea
+        label: Intro (optional)
+        rows: 3
+        default: ""

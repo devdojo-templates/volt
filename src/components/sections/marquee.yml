@@ -1,0 +1,16 @@
+title: Electric Marquee
+description: Full-bleed rows of scrolling display words from the marquee collection, separated by sparks
+fields:
+    showSecondRow:
+        type: toggle
+        label: Show outlined second row
+        default: "1"
+    marquee:
+        type: repeater
+        label: Marquee words
+        item_label: word
+        add_button_label: Add word
+        sub_fields:
+            word:
+                type: text
+                label: Word

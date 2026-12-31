@@ -1,0 +1,45 @@
+<Props
+    label="Projects"
+    limit="4"
+    showAllLink="1"
+    allText="All projects"
+    allUrl="/projects"
+/>
+<section class="mx-auto max-w-6xl px-6 py-16 md:py-28">
+    <div data-reveal>
+        <SectionLabel :label="label"/>
+    </div>
+
+    <ul role="list" class="mt-12 grid gap-8 sm:grid-cols-2">
+        <Foreach projects="project">
+            <li data-reveal>
+                <a href="{project.link}" class="group block">
+                    <div class="overflow-hidden bg-surface">
+                        <img src="{project.image}" alt="{project.imageAlt}" width="1200" height="900" loading="lazy" decoding="async" class="w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105 aspect-[4/3]">
+                    </div>
+                    <div class="mt-5 flex items-baseline justify-between gap-x-6">
+                        <div class="min-w-0">
+                            <h3 class="text-xl font-semibold tracking-tight text-ink group-hover:text-accent">{project.title}</h3>
+                            <p class="mt-1 text-sm text-muted">{project.category} — {project.year}</p>
+                        </div>
+                        <svg viewBox="0 0 16 16" class="size-4 shrink-0 -translate-x-1 fill-accent opacity-0 transition duration-300 ease-out group-hover:translate-x-0 group-hover:opacity-100" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M4.22 11.78a.75.75 0 0 1 0-1.06L9.44 5.5H5.75a.75.75 0 0 1 0-1.5h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V6.56l-5.22 5.22a.75.75 0 0 1-1.06 0Z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                </a>
+            </li>
+            <Break condition="loop.iteration == limit" />
+        </Foreach>
+    </ul>
+
+    <If condition="showAllLink == '1'">
+        <div data-reveal class="mt-14 flex justify-center">
+            <a href="{allUrl}" class="group inline-flex items-center gap-x-2.5 border border-line py-3 pr-3 pl-6 text-sm font-semibold text-ink hover:border-accent hover:text-accent">
+                {allText}
+                <svg viewBox="0 0 16 16" fill="currentColor" class="size-4 shrink-0 transition-transform duration-300 ease-out group-hover:translate-x-0.5" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M2 8a.75.75 0 0 1 .75-.75h8.69L8.22 4.03a.75.75 0 0 1 1.06-1.06l4.5 4.5a.75.75 0 0 1 0 1.06l-4.5 4.5a.75.75 0 0 1-1.06-1.06l3.22-3.22H2.75A.75.75 0 0 1 2 8Z" clip-rule="evenodd"/>
+                </svg>
+            </a>
+        </div>
+    </If>
+</section>

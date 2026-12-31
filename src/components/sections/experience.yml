@@ -1,0 +1,26 @@
+title: Experience
+description: A two-column grid of roles from the experience collection
+fields:
+    label:
+        type: text
+        label: Section label
+        default: "Experience"
+    experience:
+        type: repeater
+        label: Roles
+        item_label: role
+        add_button_label: Add role
+        sub_fields:
+            role:
+                type: text
+                label: Role
+            company:
+                type: text
+                label: Company
+            period:
+                type: text
+                label: Period
+            description:
+                type: textarea
+                label: Description
+                rows: 3

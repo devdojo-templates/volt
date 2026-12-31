@@ -1,0 +1,44 @@
+{
+    "name": "Noah Reyes",
+    "first_name": "Noah",
+    "last_name": "Reyes",
+    "role": "Designer & developer",
+    "email": "hello@example.com",
+    "location": "San Francisco, CA",
+    "nav_links": [
+        {
+            "text": "Projects",
+            "url": "/projects"
+        },
+        {
+            "text": "Writing",
+            "url": "/writing"
+        },
+        {
+            "text": "About",
+            "url": "/about"
+        }
+    ],
+    "social": [
+        {
+            "label": "Email",
+            "icon": "email",
+            "url": "mailto:hello@example.com"
+        },
+        {
+            "label": "GitHub",
+            "icon": "github",
+            "url": "https://github.com"
+        },
+        {
+            "label": "Dribbble",
+            "icon": "dribbble",
+            "url": "https://dribbble.com"
+        },
+        {
+            "label": "X",
+            "icon": "x",
+            "url": "https://x.com"
+        }
+    ]
+}

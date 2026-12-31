@@ -1,0 +1,24 @@
+title: Navigation
+description: The fixed top bar — bolt mark, site name, links, and the contact button
+fields:
+    links:
+        type: repeater
+        label: Menu links
+        source: site.nav_links
+        item_label: text
+        add_button_label: Add link
+        sub_fields:
+            text:
+                type: text
+                label: Label
+            url:
+                type: url
+                label: URL
+    ctaText:
+        type: text
+        label: Button text
+        default: "Contact"
+    ctaUrl:
+        type: url
+        label: Button link
+        default: "mailto:hello@example.com"

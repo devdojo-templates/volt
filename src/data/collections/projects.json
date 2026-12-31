@@ -1,0 +1,80 @@
+[
+    {
+        "title": "Ledger",
+        "slug": "ledger",
+        "category": "Product design",
+        "year": "2026",
+        "client": "Ledger Financial",
+        "role": "Lead product designer",
+        "summary": "A ground-up redesign of a fintech dashboard — turning a wall of numbers into a tool people check because they want to.",
+        "image": "/images/project-ledger.jpg",
+        "imageAlt": "Dark fintech dashboard interface with chartreuse data highlights",
+        "link": "/project/ledger",
+        "content": "<p>Ledger's dashboard had grown one widget at a time for six years. Every team had added their metric, nobody had removed one, and the result was a page that answered every question except the one that mattered: am I doing okay?</p><h2>The one-number thesis</h2><p>We rebuilt the entire product around a single daily position number. Everything else — transactions, budgets, forecasts — became supporting evidence you drill into, not competing headlines. The information didn't shrink; the hierarchy finally arrived.</p><p>The visual system followed the same rule. One accent color, used only where money moves. Neutral ink for everything at rest. Charts lost their rainbow and gained legibility.</p><h2>Shipping it</h2><p>I worked embedded with two engineers for four months, designing in the codebase rather than beside it. We shipped behind a flag to 5% of users, watched session length drop by a third — the good kind of drop — and rolled out to everyone in week nine.</p><blockquote>Daily active use rose 24% in the quarter after launch, and support tickets about \"finding things\" fell by half.</blockquote>"
+    },
+    {
+        "title": "Pulse",
+        "slug": "pulse",
+        "category": "Brand & product",
+        "year": "2026",
+        "client": "Pulse Health",
+        "role": "Design lead",
+        "summary": "Identity and app design for a health startup that wanted to feel like a coach, not a chart.",
+        "image": "/images/project-pulse.jpg",
+        "imageAlt": "Health app screens on dark background with bold typographic identity",
+        "link": "/project/pulse",
+        "content": "<p>Health apps default to two moods: clinical white or gamified candy. Pulse wanted neither — they wanted the tone of a good coach. Direct, warm, and honest about hard weeks.</p><h2>An identity built on type</h2><p>The brand is carried almost entirely by typography: a condensed display face that speaks in short, uppercase encouragements, paired with a humanist text face for the numbers and notes. No mascots, no confetti.</p><p>In the product, the day view leads with one sentence — written by the system from your actual data — instead of a ring to close. The sentence changed everything about how the app feels.</p><h2>The result</h2><p>We shipped the identity, the marketing site, and the first product release in one coordinated push. Week-four retention beat the category benchmark by double digits, and the App Store reviews kept using the word we designed for: honest.</p>"
+    },
+    {
+        "title": "Forma",
+        "slug": "forma",
+        "category": "Design & build",
+        "year": "2025",
+        "client": "Forma Studio",
+        "role": "Designer & developer",
+        "summary": "A furniture maker's storefront where the photography does the selling and the interface stays out of the frame.",
+        "image": "/images/project-forma.jpg",
+        "imageAlt": "Minimal furniture e-commerce page with a dark editorial layout",
+        "link": "/project/forma",
+        "content": "<p>Forma builds furniture slowly, in small runs, and photographs it beautifully. Their old site buried that photography under badges, banners, and urgency widgets borrowed from stores that sell nothing like furniture.</p><h2>Removing the store from the storefront</h2><p>The redesign treats each piece like an exhibit: one full-bleed image, the name, the wood, the price. The cart is a quiet line of text until you need it. Product pages read like catalog spreads, with the specification table given the same typographic care as the headline.</p><h2>Built to be kept</h2><p>I designed and built the site myself — a static front end with a light commerce layer — so the studio can run it without a retainer. Page weight stays under a megabyte with photography included, and the whole catalog re-renders from a single content file.</p><blockquote>Conversion doubled in the first season. More telling: average time on a product page went from 40 seconds to three minutes.</blockquote>"
+    },
+    {
+        "title": "Signalhouse",
+        "slug": "signalhouse",
+        "category": "Identity",
+        "year": "2025",
+        "client": "Signalhouse Network",
+        "role": "Brand designer",
+        "summary": "A visual identity for a podcast network — one system flexible enough for twelve shows that sound nothing alike.",
+        "image": "/images/project-signalhouse.jpg",
+        "imageAlt": "Podcast cover art grid with bold typographic system on dark ground",
+        "link": "/project/signalhouse",
+        "content": "<p>Twelve shows, twelve hosts, twelve audiences — and one network that needed to feel like a network without flattening any of them. The brief was a system, not a logo.</p><h2>A grid that argues</h2><p>The identity is a rigid typographic grid that each show is allowed to break in exactly one way: its own color, its own glyph, its own crop. The tension between the fixed frame and the one violation is what makes the family read as a family.</p><p>Cover art, episode cards, audiograms, and the web player all run from the same rules, so a new show can be brand-complete in an afternoon.</p><h2>Rollout</h2><p>We relaunched all twelve shows on the same day with a coordinated feed takeover. The network's combined subscriber count grew 40% over the following two quarters, and three shows charted in their categories for the first time.</p>"
+    },
+    {
+        "title": "Atlas",
+        "slug": "atlas",
+        "category": "Product design",
+        "year": "2024",
+        "client": "Atlas App Co.",
+        "role": "Product designer",
+        "summary": "A travel journal that captures the trip while it happens — designed for one thumb, bad signal, and better memories.",
+        "image": "/images/project-atlas.jpg",
+        "imageAlt": "Travel journal app screens with dark maps and bold place typography",
+        "link": "/project/atlas",
+        "content": "<p>Every travel app is built for planning. Atlas is built for the middle of the trip — the train platform, the market, the moment you want to keep. That constraint drove every decision.</p><h2>Designed for one thumb</h2><p>Capture is a single gesture: swipe up, and the app stamps the place, time, and weather around whatever you add — a photo, a line of text, nothing at all. Everything works offline and syncs when the signal returns. The journal assembles itself; the trip stays yours.</p><h2>The map as the memory</h2><p>Afterward, the trip renders as a dark map with your route drawn in a single bright line — the template for the postcards, the recap film, and the printed book we added in year two. People started taking trips with the artifact in mind.</p><blockquote>Atlas reached 100k journals in its first year, with a 4.8 rating and zero paid acquisition.</blockquote>"
+    },
+    {
+        "title": "Mono",
+        "slug": "mono",
+        "category": "Side project",
+        "year": "2024",
+        "client": "Open source",
+        "role": "Designer & maintainer",
+        "summary": "An open-source icon set of 320 glyphs drawn on one strict grid — used in products I'll never see.",
+        "image": "/images/project-mono.jpg",
+        "imageAlt": "Grid of monochrome icons glowing on a dark ground",
+        "link": "/project/mono",
+        "content": "<p>Mono started as a weekend of frustration with icon sets that almost matched. Six years later it's 320 glyphs, one stroke weight, one grid, and a test suite that rejects any icon that breaks the rules.</p><h2>The rules are the product</h2><p>Every glyph is drawn on a 16px grid with a 1.5px stroke, rounded terminals, and a fixed optical margin. The consistency isn't a style choice — it's the feature. Icons from version one still sit perfectly beside icons added last month.</p><h2>Maintenance as design practice</h2><p>Reviewing community contributions taught me more about visual systems than any client project: writing rules precise enough that a stranger can draw an icon I'd approve is design at its most honest.</p><p>Mono ships as SVG, a web font, and a Figma library, and gets about 40k npm downloads a month.</p>"
+    }
+]

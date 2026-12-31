@@ -1,0 +1,21 @@
+title: Bio
+description: The about-page opener — portrait beside two paragraphs of the story
+fields:
+    image:
+        type: image
+        label: Portrait
+        default: "/images/portrait.jpg"
+    imageAlt:
+        type: text
+        label: Portrait alt text
+        default: "Portrait of Noah Reyes"
+    body:
+        type: textarea
+        label: First paragraph
+        rows: 4
+        default: "I’m Noah — a designer and developer in San Francisco. I’ve spent the last decade shipping digital products end to end: leading design teams, drawing identity systems, and writing the front-end code that makes them real."
+    bodyTwo:
+        type: textarea
+        label: Second paragraph
+        rows: 4
+        default: "These days I lead design at Northwind Labs, maintain the Mono icon set, and take on one or two independent projects a year. When I’m off the clock I’m usually drawing letterforms or riding somewhere steep."

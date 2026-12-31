@@ -1,0 +1,24 @@
+title: Not Found
+description: The 404 poster — a giant accent code, a short explanation, and the way home
+fields:
+    code:
+        type: text
+        label: Code
+        default: "404"
+    heading:
+        type: text
+        label: Heading
+        default: "This page went dark"
+    note:
+        type: textarea
+        label: Note
+        rows: 3
+        default: "The page you’re after has been moved, renamed, or never existed. The homepage has everything that does."
+    buttonText:
+        type: text
+        label: Button text
+        default: "Back home"
+    buttonUrl:
+        type: url
+        label: Button link
+        default: "/"

@@ -1,0 +1,17 @@
+{
+    "name": "Volt",
+    "dialect": "html",
+    "description": "A bold poster-style personal portfolio and blog — a giant chartreuse display name, dark project cards, a hairline writing ledger, and an electric marquee.",
+    "icon": "⚡",
+    "repo": "https://github.com/devdojo-templates/volt",
+    "order": 27,
+    "category": "portfolio",
+    "theme": "dark",
+    "accent": "#e0f11f",
+    "pages": [
+        "Home",
+        "Projects",
+        "Writing",
+        "About"
+    ]
+}

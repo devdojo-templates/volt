@@ -1,0 +1,42 @@
+<Props showSecondRow="1" />
+<section class="overflow-hidden py-16 md:py-24" aria-hidden="true">
+    <div class="marquee-track flex w-max items-center">
+        <div class="flex items-center">
+            <Foreach marquee="item">
+                <p class="display-type px-6 text-[clamp(4rem,9vw,8rem)] font-black text-accent">{item.word}</p>
+                <svg viewBox="0 0 24 24" class="size-[clamp(1.5rem,3vw,2.5rem)] shrink-0 fill-accent" aria-hidden="true">
+                    <path d="M12 0c.63 6.63 5.37 11.37 12 12-6.63.63-11.37 5.37-12 12-.63-6.63-5.37-11.37-12-12C6.63 11.37 11.37 6.63 12 0Z"/>
+                </svg>
+            </Foreach>
+        </div>
+        <div class="flex items-center">
+            <Foreach marquee="item">
+                <p class="display-type px-6 text-[clamp(4rem,9vw,8rem)] font-black text-accent">{item.word}</p>
+                <svg viewBox="0 0 24 24" class="size-[clamp(1.5rem,3vw,2.5rem)] shrink-0 fill-accent" aria-hidden="true">
+                    <path d="M12 0c.63 6.63 5.37 11.37 12 12-6.63.63-11.37 5.37-12 12-.63-6.63-5.37-11.37-12-12C6.63 11.37 11.37 6.63 12 0Z"/>
+                </svg>
+            </Foreach>
+        </div>
+    </div>
+
+    <If condition="showSecondRow == '1'">
+        <div class="marquee-track mt-4 flex w-max items-center" data-direction="reverse">
+            <div class="flex items-center">
+                <Foreach marquee="item">
+                    <p class="display-type text-outline-accent px-6 text-[clamp(4rem,9vw,8rem)] font-black">{item.word}</p>
+                    <svg viewBox="0 0 24 24" class="size-[clamp(1.5rem,3vw,2.5rem)] shrink-0 fill-accent" aria-hidden="true">
+                        <path d="M12 0c.63 6.63 5.37 11.37 12 12-6.63.63-11.37 5.37-12 12-.63-6.63-5.37-11.37-12-12C6.63 11.37 11.37 6.63 12 0Z"/>
+                    </svg>
+                </Foreach>
+            </div>
+            <div class="flex items-center">
+                <Foreach marquee="item">
+                    <p class="display-type text-outline-accent px-6 text-[clamp(4rem,9vw,8rem)] font-black">{item.word}</p>
+                    <svg viewBox="0 0 24 24" class="size-[clamp(1.5rem,3vw,2.5rem)] shrink-0 fill-accent" aria-hidden="true">
+                        <path d="M12 0c.63 6.63 5.37 11.37 12 12-6.63.63-11.37 5.37-12 12-.63-6.63-5.37-11.37-12-12C6.63 11.37 11.37 6.63 12 0Z"/>
+                    </svg>
+                </Foreach>
+            </div>
+        </div>
+    </If>
+</section>

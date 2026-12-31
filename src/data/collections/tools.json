@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Figma",
+        "description": "Interface & identity design",
+        "value": "92%"
+    },
+    {
+        "name": "Code",
+        "description": "HTML, CSS & TypeScript",
+        "value": "84%"
+    },
+    {
+        "name": "Motion",
+        "description": "Prototyping & micro-interaction",
+        "value": "76%"
+    }
+]

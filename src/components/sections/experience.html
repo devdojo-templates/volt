@@ -1,0 +1,16 @@
+<Props label="Experience" />
+<section class="mx-auto max-w-6xl px-6 py-16 md:py-28">
+    <div data-reveal>
+        <SectionLabel :label="label"/>
+    </div>
+
+    <ul role="list" class="mt-12 grid gap-x-8 gap-y-12 md:grid-cols-2">
+        <Foreach experience="job">
+            <li data-reveal>
+                <h3 class="text-xl font-semibold tracking-tight text-ink">{job.role}</h3>
+                <p class="mt-1.5 text-sm text-muted"><span class="font-semibold text-accent">{job.company}</span> · {job.period}</p>
+                <p class="mt-4 max-w-[52ch] text-base/7 text-pretty text-muted">{job.description}</p>
+            </li>
+        </Foreach>
+    </ul>
+</section>

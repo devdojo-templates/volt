@@ -1,0 +1,26 @@
+title: Education
+description: A two-column grid of schooling from the education collection
+fields:
+    label:
+        type: text
+        label: Section label
+        default: "Education"
+    education:
+        type: repeater
+        label: Entries
+        item_label: degree
+        add_button_label: Add entry
+        sub_fields:
+            degree:
+                type: text
+                label: Degree
+            school:
+                type: text
+                label: School
+            period:
+                type: text
+                label: Period
+            description:
+                type: textarea
+                label: Description
+                rows: 3

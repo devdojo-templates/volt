@@ -1,0 +1,16 @@
+<Props
+    kicker=""
+    heading="Page"
+    intro=""
+/>
+<section class="mx-auto max-w-6xl px-6 pt-36 pb-10 md:pt-48 md:pb-14">
+    <If kicker>
+        <p data-reveal class="text-sm font-medium tracking-[0.25em] text-muted uppercase">{kicker}</p>
+    </If>
+
+    <h1 data-reveal class="display-type mt-4 max-w-[10ch] text-[clamp(3.5rem,11vw,9rem)] font-black text-balance text-accent">{heading}</h1>
+
+    <If intro>
+        <p data-reveal class="mt-8 max-w-[52ch] text-lg text-pretty text-muted">{intro}</p>
+    </If>
+</section>

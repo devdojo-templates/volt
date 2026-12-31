@@ -1,0 +1,26 @@
+[
+    {
+        "degree": "MFA, Interaction Design",
+        "school": "California College of the Arts",
+        "period": "2014 — 2016",
+        "description": "Thesis on typographic systems in software interfaces. Studio practice in identity, motion, and front-end prototyping."
+    },
+    {
+        "degree": "BS, Computer Science",
+        "school": "University of Washington",
+        "period": "2010 — 2014",
+        "description": "Focused on human-computer interaction and graphics. Built the engineering habits that let design decisions ship."
+    },
+    {
+        "degree": "Certificate, Type Design",
+        "school": "Cooper Union",
+        "period": "2017",
+        "description": "A year of drawing letterforms under people who've drawn them for decades. Changed how I look at every page since."
+    },
+    {
+        "degree": "Exchange, Visual Communication",
+        "school": "Design Academy Eindhoven",
+        "period": "2013",
+        "description": "A semester of Dutch poster tradition — grids, scale, and the confidence to let type be the image."
+    }
+]

@@ -1,0 +1,26 @@
+title: Project Grid
+description: Dark project cards from the projects collection — image, title, category, and a hover arrow
+fields:
+    label:
+        type: text
+        label: Section label
+        default: "Projects"
+    limit:
+        type: number
+        label: Projects shown
+        min: 1
+        max: 12
+        step: 1
+        default: "4"
+    showAllLink:
+        type: toggle
+        label: Show all-projects button
+        default: "1"
+    allText:
+        type: text
+        label: Button text
+        default: "All projects"
+    allUrl:
+        type: url
+        label: Button link
+        default: "/projects"

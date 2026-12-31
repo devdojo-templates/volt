@@ -1,0 +1,32 @@
+title: Poster Hero
+description: The full-viewport signature — a giant stacked display name with the portrait pill cut into the letters
+fields:
+    kicker:
+        type: text
+        label: Kicker line
+        default: "Designing & building digital products — since 2016"
+    firstLine:
+        type: text
+        label: Name — first line
+        default: "Noah"
+    secondLine:
+        type: text
+        label: Name — second line
+        default: "Reyes"
+    portrait:
+        type: image
+        label: Portrait
+        default: "/images/portrait.jpg"
+    portraitAlt:
+        type: text
+        label: Portrait alt text
+        default: "Portrait of Noah Reyes"
+    intro:
+        type: textarea
+        label: Intro
+        rows: 3
+        default: "I’m Noah Reyes — a designer and developer creating digital products, identities, and the websites that carry them."
+    showScrollCue:
+        type: toggle
+        label: Show scroll cue
+        default: "1"

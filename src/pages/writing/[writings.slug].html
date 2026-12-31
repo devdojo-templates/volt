@@ -1,0 +1,39 @@
+<LayoutsMain :title="writings.title" :description="writings.description">
+    <article class="mx-auto max-w-6xl px-6 pt-36 pb-16 md:pt-48 md:pb-28">
+        <div data-reveal class="flex flex-wrap items-baseline gap-x-5 gap-y-2">
+            <p class="text-sm font-semibold tracking-[0.2em] text-accent uppercase">{writings.category}</p>
+            <p class="text-sm tabular-nums text-muted">{writings.dateFormatted}</p>
+            <p class="text-sm text-muted">{writings.readTime}</p>
+        </div>
+
+        <h1 data-reveal class="display-type mt-6 max-w-[16ch] text-[clamp(2.75rem,7vw,6rem)] font-black text-pretty text-ink">{writings.title}</h1>
+        <p data-reveal class="mt-8 max-w-[52ch] text-xl/8 text-pretty text-muted">{writings.description}</p>
+
+        <div data-reveal class="prose mt-14 max-w-[68ch] border-t border-line pt-12">
+            {!! writings.content !!}
+        </div>
+    </article>
+
+    <section class="mx-auto max-w-6xl px-6">
+        <div class="border-t border-line py-16 md:py-24">
+            <div data-reveal>
+                <SectionLabel label="Keep reading"/>
+            </div>
+            <ul role="list" class="mt-8">
+                <Foreach entries="other">
+                    <If condition="other.slug != writings.slug">
+                        <li data-reveal class="border-b border-line">
+                            <a href="{other.link}" class="group grid items-baseline gap-x-8 gap-y-1.5 py-6 sm:grid-cols-[1fr_auto_auto]">
+                                <h3 class="min-w-0 text-lg font-semibold tracking-tight text-pretty text-ink group-hover:text-accent">{other.title}</h3>
+                                <p class="text-sm tabular-nums text-muted">{other.dateFormatted}</p>
+                                <p class="text-sm font-semibold tracking-[0.15em] text-accent uppercase sm:w-20 sm:text-right">{other.category}</p>
+                            </a>
+                        </li>
+                    </If>
+                </Foreach>
+            </ul>
+        </div>
+    </section>
+
+    <SectionsContact/>
+</LayoutsMain>

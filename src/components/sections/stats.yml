@@ -1,0 +1,19 @@
+title: Stats Band
+description: Divider-separated giant accent numerals from the stats collection
+fields:
+    label:
+        type: text
+        label: Section label (optional)
+        default: ""
+    stats:
+        type: repeater
+        label: Stats
+        item_label: label
+        add_button_label: Add stat
+        sub_fields:
+            value:
+                type: text
+                label: Value
+            label:
+                type: text
+                label: Label

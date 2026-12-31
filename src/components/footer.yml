@@ -1,0 +1,48 @@
+title: Footer
+description: The site footer — mark, tagline, links, social icons, and the copyright line
+fields:
+    tagline:
+        type: textarea
+        label: Tagline
+        rows: 2
+        default: "Designing and building digital products people remember."
+    copyright:
+        type: text
+        label: Copyright line
+        default: "© 2026 Noah Reyes. All rights reserved."
+    links:
+        type: repeater
+        label: Footer links
+        source: site.nav_links
+        item_label: text
+        add_button_label: Add link
+        sub_fields:
+            text:
+                type: text
+                label: Label
+            url:
+                type: url
+                label: URL
+    social:
+        type: repeater
+        label: Social links
+        source: site.social
+        item_label: label
+        add_button_label: Add social link
+        sub_fields:
+            label:
+                type: text
+                label: Label
+            icon:
+                type: select
+                label: Icon
+                options:
+                    email: Email
+                    github: GitHub
+                    dribbble: Dribbble
+                    x: X
+                    linkedin: LinkedIn
+                    instagram: Instagram
+            url:
+                type: url
+                label: URL

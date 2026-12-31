@@ -1,0 +1,40 @@
+<Props title="Noah Reyes — Designer & developer" description="Designer and developer in San Francisco, building digital products people remember." />
+<!DOCTYPE html>
+<html lang="en" class="scheme-only-dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- The title and description are set per page via the layout component's attributes -->
+    <title>{title}</title>
+    <meta name="description" content="{description}">
+
+    <!-- Marks JS as available before first paint, so the reveal system only ever hides content it can show again -->
+    <script>document.documentElement.classList.add('js');</script>
+
+    <meta property="og:title" content="{title}">
+    <meta property="og:description" content="{description}">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+    <!-- The two faces: Big Shoulders for display, DM Sans for text and UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,700..900&family=DM+Sans:opsz,wght@9..40,400..600&display=swap">
+
+    <!-- The line below loads Tailwind and inlines your src/css/site.css -->
+    <Vite src="src/css/site.css" />
+</head>
+<body data-instant-navigation class="isolate bg-canvas font-sans text-ink antialiased">
+    <Nav :links="site.nav_links"/>
+
+    <main>
+        <Slot />
+    </main>
+
+    <Footer :links="site.nav_links" :social="site.social"/>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

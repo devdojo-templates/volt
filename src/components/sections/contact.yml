@@ -1,0 +1,28 @@
+title: Contact
+description: The closing call to action — a giant display heading, the accent email button, location, and social links
+fields:
+    label:
+        type: text
+        label: Section label
+        default: "Contact"
+    heading:
+        type: text
+        label: Heading
+        default: "Let’s make something"
+    headingAccent:
+        type: text
+        label: Heading — accent word
+        default: "electric"
+    note:
+        type: textarea
+        label: Note
+        rows: 2
+        default: "Have a project in mind, or just want to talk shop? My inbox is open."
+    email:
+        type: text
+        label: Email address
+        default: "hello@example.com"
+    showSocial:
+        type: toggle
+        label: Show social links
+        default: "1"

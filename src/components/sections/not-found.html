@@ -1,0 +1,18 @@
+<Props
+    code="404"
+    heading="This page went dark"
+    note="The page you’re after has been moved, renamed, or never existed. The homepage has everything that does."
+    buttonText="Back home"
+    buttonUrl="/"
+/>
+<section class="flex min-h-svh flex-col items-center justify-center px-6 py-24 text-center">
+    <p class="display-type text-[clamp(6rem,25vw,20rem)] font-black text-accent">{code}</p>
+    <h1 class="display-type mt-4 text-3xl font-extrabold text-ink sm:text-4xl">{heading}</h1>
+    <p class="mx-auto mt-6 max-w-[44ch] text-base text-pretty text-muted">{note}</p>
+    <a href="{buttonUrl}" class="group mt-10 inline-flex items-center gap-x-2.5 bg-accent py-3 pr-3 pl-6 text-sm font-semibold text-accent-ink hover:bg-ink hover:text-canvas focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+        {buttonText}
+        <svg viewBox="0 0 16 16" fill="currentColor" class="size-4 shrink-0 transition-transform duration-300 ease-out group-hover:translate-x-0.5" aria-hidden="true">
+            <path fill-rule="evenodd" d="M2 8a.75.75 0 0 1 .75-.75h8.69L8.22 4.03a.75.75 0 0 1 1.06-1.06l4.5 4.5a.75.75 0 0 1 0 1.06l-4.5 4.5a.75.75 0 0 1-1.06-1.06l3.22-3.22H2.75A.75.75 0 0 1 2 8Z" clip-rule="evenodd"/>
+        </svg>
+    </a>
+</section>
